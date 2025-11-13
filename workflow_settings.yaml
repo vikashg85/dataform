@@ -1,0 +1,4 @@
+defaultProject: sunny-aspect-390605
+defaultDataset: dataform
+defaultAssertionDataset: dataform_assertions
+dataformCoreVersion: 3.0.26

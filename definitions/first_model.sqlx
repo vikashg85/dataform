@@ -1,0 +1,9 @@
+
+config {
+    type: "view",
+    schema: "test_ds"
+}
+
+select "Test" as name,
+    "Test_1" as name_2
+    

@@ -1,0 +1,6 @@
+config {
+    type: "view",
+    schema: "test_ds"
+}
+
+select * from ${ref("first_model")}
